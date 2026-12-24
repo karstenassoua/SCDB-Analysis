@@ -153,13 +153,6 @@ The four grouping specifications are `beta_v2` (party-20 + court4), `party20_kat
 | 117        | ACBarrett    |
 | 118        | KBJackson    |
 
-## Appendix
-### LASSO Results Graphs
-![LASSO All Effects ](output/reports/coefficients/lasso_effects_overview.png)
-
-![LASSO Issue Effects](output/reports/coefficients/lasso_issue_effects.png)
-
-![Most Common Splits](output/final/tree_interpretation/tree_category_split_frequencies.png)
 ## External Resources
 
 [The SCDB data](http://scdb.wustl.edu/data.php) and Katz, Bommarito & Blackman court and party mappings (adapted from [their replication code](https://github.com/mjbommar/scotus-predict-v2/blob/master/src/legacy_model_data.py)) are external resources. My implementation also uses established R algorithms from the stats, glmnet, and r_part packages.
