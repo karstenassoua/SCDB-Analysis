@@ -1,4 +1,29 @@
+# Local R and RStudio state
 .Rproj.user
 .Rhistory
 .RData
 .Ruserdata
+.Rapp.history
+.DS_Store
+*.RData
+*.Rhistory
+*.rds
+
+# Local archives and rollback copies
+/archive/
+
+# Retain only the active analysis outputs.
+/output/**
+!/output/**/
+!/output/**/*.csv
+!/output/final/models/model_objects.rds
+!/output/final/tree_interpretation/depth4_decision_trees.pdf
+!/output/final/tree_interpretation/tree_category_split_frequencies*.png
+!/output/final/tree_interpretation/tree_example_*.png
+!/output/reports/coefficients/*_issue_effects.png
+!/output/reports/coefficients/lasso_example_*.png
+!/output/reports/coefficients/lasso_effects_overview*.png
+!/output/reports/coefficients/lasso_feature_heatmaps.pdf
+!/output/reports/coefficients/lasso_justice_effects.pdf
+!/output/experiments/tree_sensitivity/tree_*_sensitivity.png
+/output/**/run_config.csv
